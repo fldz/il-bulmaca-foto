@@ -1,0 +1,85 @@
+# Fotoğraf kaynakları
+
+Tüm fotoğraflar Wikimedia Commons'tan alınmış, 800x600 boyutuna kırpılıp WebP'ye çevrilmiştir.
+
+- **adana-1.webp** (Adana): "Taşköprü'nün Panoramik Fotoğrafı.jpg", MUSTAFA TOR, CC BY-SA 2.5, https://commons.wikimedia.org/wiki/File:Ta%C5%9Fk%C3%B6pr%C3%BC%27n%C3%BCn_Panoramik_Foto%C4%9Fraf%C4%B1.jpg
+- **adiyaman-1.webp** (Adıyaman): "Nemrut statues 2.jpg", Linda M Caldwell, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Nemrut_statues_2.jpg
+- **afyonkarahisar-1.webp** (Afyonkarahisar): "Afyonkarahisar Castle, 2018 3.jpg", Bluetime93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Afyonkarahisar_Castle%2C_2018_3.jpg
+- **agri-1.webp** (Ağrı): "00 3411 İshak Paşa Sarayı - Turkey.jpg", W. Bulach, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:00_3411_%C4%B0shak_Pa%C5%9Fa_Saray%C4%B1_-_Turkey.jpg
+- **amasya-1.webp** (Amasya): "Amasya Yeşilırmak 086 (1).jpg", Dosseman, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Amasya_Ye%C5%9Fil%C4%B1rmak_086_%281%29.jpg
+- **ankara-1.webp** (Ankara): "Ataturk's Mausoleum (6225341313).jpg", William Neuheisel, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Ataturk%27s_Mausoleum_%286225341313%29.jpg
+- **antalya-1.webp** (Antalya): "Aspendos Theatre 0611.jpg", Dosseman, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Aspendos_Theatre_0611.jpg
+- **artvin-1.webp** (Artvin): "Borçka-Karagöl Nature Park 09.jpg", Valen1988, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Bor%C3%A7ka-Karag%C3%B6l_Nature_Park_09.jpg
+- **aydin-1.webp** (Aydın): "Aphrodisias - Tetrapylon 06.jpg", Bernard Gagnon, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Aphrodisias_-_Tetrapylon_06.jpg
+- **balikesir-1.webp** (Balıkesir): "Cunda Island, Ayvalık.jpg", Maurice Flesier, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Cunda_Island%2C_Ayval%C4%B1k.jpg
+- **bilecik-1.webp** (Bilecik): "Ertuğrul Gazi Türbesi.JPG", Maderibeyza, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Ertu%C4%9Frul_Gazi_T%C3%BCrbesi.JPG
+- **bingol-1.webp** (Bingöl): "Bingolcitycenter.jpg", Bingolll, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Bingolcitycenter.jpg
+- **bitlis-1.webp** (Bitlis): "Nemrut Lake aerial.jpg", Aydın ÇAY, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Nemrut_Lake_aerial.jpg
+- **bolu-1.webp** (Bolu): "Abant lake snowy.jpg", Antoloji, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Abant_lake_snowy.jpg
+- **burdur-1.webp** (Burdur): "Lake Salda .jpg", Iamozlem, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lake_Salda_.jpg
+- **bursa-1.webp** (Bursa): "Cumalıkızık Evleri.jpg", Hamdigumus, CC0, https://commons.wikimedia.org/wiki/File:Cumal%C4%B1k%C4%B1z%C4%B1k_Evleri.jpg
+- **canakkale-1.webp** (Çanakkale): "Çanakkale town Seafront aka Kordon Trojan horse replica in 2017 3473 1.jpg", Dosseman, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%C3%87anakkale_town_Seafront_aka_Kordon_Trojan_horse_replica_in_2017_3473_1.jpg
+- **cankiri-1.webp** (Çankırı): "Çankırı tuz kayası.jpg", Acar54, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%C3%87ank%C4%B1r%C4%B1_tuz_kayas%C4%B1.jpg
+- **corum-1.webp** (Çorum): "Lion Gate, Hattusa 01.jpg", Bernard Gagnon, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Lion_Gate%2C_Hattusa_01.jpg
+- **denizli-1.webp** (Denizli): "The travertines of Pamukkale 3.jpg", Slyronit, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:The_travertines_of_Pamukkale_3.jpg
+- **diyarbakir-1.webp** (Diyarbakır): "Dicle Bridge, 2016.jpg", Hedda Gabler, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Dicle_Bridge%2C_2016.jpg
+- **edirne-1.webp** (Edirne): "20120604 Edirne view from the top of the Minaret of Selimiye Mosque Edirne Turkey Panoramic.jpg", Ggia, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:20120604_Edirne_view_from_the_top_of_the_Minaret_of_Selimiye_Mosque_Edirne_Turkey_Panoramic.jpg
+- **elazig-1.webp** (Elazığ): "Festung Harput.jpg", Ingeborg Simon, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Festung_Harput.jpg
+- **erzincan-1.webp** (Erzincan): "Kemaliye Taş Yolu and Karanlik Kanyon.jpg", Bodrumlu60, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Kemaliye_Ta%C5%9F_Yolu_and_Karanlik_Kanyon.jpg
+- **erzurum-1.webp** (Erzurum): "Çifte Minareli Medrese (Erzurum) Exterior front side in 2006 3278 straightened.jpg", Dosseman, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%C3%87ifte_Minareli_Medrese_%28Erzurum%29_Exterior_front_side_in_2006_3278_straightened.jpg
+- **eskisehir-1.webp** (Eskişehir): "Eskişehir odunpazarı evleri.jpg", Honacan, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Eski%C5%9Fehir_odunpazar%C4%B1_evleri.jpg
+- **gaziantep-1.webp** (Gaziantep): "The Oceanus and Tethys Mosaic.jpg", Bernard Gagnon, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:The_Oceanus_and_Tethys_Mosaic.jpg
+- **giresun-1.webp** (Giresun): "Island of Giresun - Giresun Adası 03.JPG", Zeynel Cebeci, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Island_of_Giresun_-_Giresun_Adas%C4%B1_03.JPG
+- **gumushane-1.webp** (Gümüşhane): "Karaca Mağarası (02).jpg", En Merker, CC0, https://commons.wikimedia.org/wiki/File:Karaca_Ma%C4%9Faras%C4%B1_%2802%29.jpg
+- **hakkari-1.webp** (Hakkari): "Cilo Dağı uzaktan.jpg", Alekana, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Cilo_Da%C4%9F%C4%B1_uzaktan.jpg
+- **hatay-1.webp** (Hatay): "Antakya Church of St. Peter exterior ın 2004 01.jpg", Dosseman, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Antakya_Church_of_St._Peter_exterior_%C4%B1n_2004_01.jpg
+- **isparta-1.webp** (Isparta): "Lake Eğirdir waterfront in Eğirdir, March 2024 04.jpg", Calistemon, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lake_E%C4%9Firdir_waterfront_in_E%C4%9Firdir%2C_March_2024_04.jpg
+- **mersin-1.webp** (Mersin): "Kizkalesi, Erdemli.IMG 3491.jpg", YG01, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Kizkalesi%2C_Erdemli.IMG_3491.jpg
+- **istanbul-1.webp** (İstanbul): "Hagia Sophia Mars 2013.jpg", Arild Vågen, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Mars_2013.jpg
+- **izmir-1.webp** (İzmir): "Ephesus Celsus Library Façade.jpg", Benh LIEU SONG, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Ephesus_Celsus_Library_Fa%C3%A7ade.jpg
+- **kars-1.webp** (Kars): "Church of the Holy Redeemer - Ani Ruins.jpg", Panegyrics of Granovetter, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Church_of_the_Holy_Redeemer_-_Ani_Ruins.jpg
+- **kastamonu-1.webp** (Kastamonu): "Kastamonu Castle, Turkey.jpg", Nedim Ardoğa, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Kastamonu_Castle%2C_Turkey.jpg
+- **kayseri-1.webp** (Kayseri): "Kayseri Bürüngüz Camii ve Erciyes Dağı.jpg", Abdurrahman Çam, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Kayseri_B%C3%BCr%C3%BCng%C3%BCz_Camii_ve_Erciyes_Da%C4%9F%C4%B1.jpg
+- **kirklareli-1.webp** (Kırklareli): "İğneada Longoz Ormanı 07.jpg", Justinianus, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%C4%B0%C4%9Fneada_Longoz_Orman%C4%B1_07.jpg
+- **kirsehir-1.webp** (Kırşehir): "Cacabey Medresesi 2.jpg", Kharkil, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Cacabey_Medresesi_2.jpg
+- **kocaeli-1.webp** (Kocaeli): "Kartepe kayak Merkezi (1) 01.jpg", Kocaeligönüllüsü, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Kartepe_kayak_Merkezi_%281%29_01.jpg
+- **konya-1.webp** (Konya): "Mevlana Müzesi 01.jpg", Bernard Gagnon, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Mevlana_M%C3%BCzesi_01.jpg
+- **kutahya-1.webp** (Kütahya): "Aizanoi Zeus temple 2215.jpg", Dosseman, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Aizanoi_Zeus_temple_2215.jpg
+- **malatya-1.webp** (Malatya): "Malatya Aprikot Cakes.JPG", Bjørn Christian Tørrissen, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Malatya_Aprikot_Cakes.JPG
+- **manisa-1.webp** (Manisa): "The Bath-Gymnasium complex at Sardis, late 2nd - early 3rd century AD, Sardis, Turkey (17098680002).jpg", Carole Raddato, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:The_Bath-Gymnasium_complex_at_Sardis%2C_late_2nd_-_early_3rd_century_AD%2C_Sardis%2C_Turkey_%2817098680002%29.jpg
+- **kahramanmaras-1.webp** (Kahramanmaraş): "46000 Çukurhisar-Kahramanmaraş Merkez-Kahramanmaraş, Turkey - panoramio (7).jpg", Murat1986, CC BY 3.0, https://commons.wikimedia.org/wiki/File:46000_%C3%87ukurhisar-Kahramanmara%C5%9F_Merkez-Kahramanmara%C5%9F%2C_Turkey_-_panoramio_%287%29.jpg
+- **mardin-1.webp** (Mardin): "Eski Mardin Sokakları.jpg", Hamdigumus, CC0, https://commons.wikimedia.org/wiki/File:Eski_Mardin_Sokaklar%C4%B1.jpg
+- **mugla-1.webp** (Muğla): "Ölüdeniz lagoon.jpg", Hsuparneeuq, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%C3%96l%C3%BCdeniz_lagoon.jpg
+- **mus-1.webp** (Muş): "Mush 1213.jpg", Dosseman, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mush_1213.jpg
+- **nevsehir-1.webp** (Nevşehir): "Cappadocia Aerial View Landscape.jpg", Benh LIEU SONG, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Cappadocia_Aerial_View_Landscape.jpg
+- **nigde-1.webp** (Niğde): "Yelatan Aladağlar 03.jpg", Yasinybayol, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Yelatan_Alada%C4%9Flar_03.jpg
+- **ordu-1.webp** (Ordu): "Ordu Boztepe Ropeway, „Batumi“ cabin.JPG", Giorgi Balakhadze, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Ordu_Boztepe_Ropeway%2C_%E2%80%9EBatumi%E2%80%9C_cabin.JPG
+- **rize-1.webp** (Rize): "Rize Tea Plantation 2005-jk.jpg", Wikimol, CC BY-SA 2.5, https://commons.wikimedia.org/wiki/File:Rize_Tea_Plantation_2005-jk.jpg
+- **sakarya-1.webp** (Sakarya): "Sapanca Lake (2020).jpg", Antoloji, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sapanca_Lake_%282020%29.jpg
+- **samsun-1.webp** (Samsun): "Bandırma Vapuru Samsun.jpg", Bilgiamiri, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Band%C4%B1rma_Vapuru_Samsun.jpg
+- **siirt-1.webp** (Siirt): "Siirt, Delikli Taş View.jpg", Nurshin, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Siirt%2C_Delikli_Ta%C5%9F_View.jpg
+- **sinop-1.webp** (Sinop): "Sinop Tarihi Cezaevi 1.JPG", Basak, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sinop_Tarihi_Cezaevi_1.JPG
+- **sivas-1.webp** (Sivas): "Divriği Great Mosque and Hospital.jpg", Dosseman, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Divri%C4%9Fi_Great_Mosque_and_Hospital.jpg
+- **tekirdag-1.webp** (Tekirdağ): "Dalyan 1.jpg", Alper eral, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Dalyan_1.jpg
+- **tokat-1.webp** (Tokat): "Ballıca Cave 1933.jpg", Dosseman, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ball%C4%B1ca_Cave_1933.jpg
+- **trabzon-1.webp** (Trabzon): "Sümela Manastırı 2014-6.jpg", Hamdigumus, CC0, https://commons.wikimedia.org/wiki/File:S%C3%BCmela_Manast%C4%B1r%C4%B1_2014-6.jpg
+- **tunceli-1.webp** (Tunceli): "A mountain located in the Munzur Valley National Park.jpg", Eren Mengeş, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:A_mountain_located_in_the_Munzur_Valley_National_Park.jpg
+- **sanliurfa-1.webp** (Şanlıurfa): "Balıklıgöl, Urfa 2015.jpg", Hamdigumus, CC0, https://commons.wikimedia.org/wiki/File:Bal%C4%B1kl%C4%B1g%C3%B6l%2C_Urfa_2015.jpg
+- **usak-1.webp** (Uşak): "Ulubey Kanyonu Clandras Köprüsü.jpg", Hamdigumus, CC0, https://commons.wikimedia.org/wiki/File:Ulubey_Kanyonu_Clandras_K%C3%B6pr%C3%BCs%C3%BC.jpg
+- **van-1.webp** (Van): "Akdamar island Van lake.jpg", Liselottediehl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Akdamar_island_Van_lake.jpg
+- **yozgat-1.webp** (Yozgat): "Yozgat National Park.png", Tyrelt, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Yozgat_National_Park.png
+- **zonguldak-1.webp** (Zonguldak): "Zonguldak2.jpg", Bertramz, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Zonguldak2.jpg
+- **aksaray-1.webp** (Aksaray): "Ihlara Valley, Turkey.jpg", Andrada Boldis, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ihlara_Valley%2C_Turkey.jpg
+- **bayburt-1.webp** (Bayburt): "Bayburt kalesi.JPG", Serguzesht, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Bayburt_kalesi.JPG
+- **karaman-1.webp** (Karaman): "KaramanKale1.jpg", Klaus-Peter Simon, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:KaramanKale1.jpg
+- **kirikkale-1.webp** (Kırıkkale): "MKE Aile Parkı 2011 - panoramio.jpg", 71ergun, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:MKE_Aile_Park%C4%B1_2011_-_panoramio.jpg
+- **batman-1.webp** (Batman): "Malabadi Bridge 2.jpg", Kaya Elifnur 72, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Malabadi_Bridge_2.jpg
+- **sirnak-1.webp** (Şırnak): "Cizre köprüsü.png", KediÇobanı, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Cizre_k%C3%B6pr%C3%BCs%C3%BC.png
+- **bartin-1.webp** (Bartın): "Amasra, Turkey, Castle, view from the island.jpg", Babbsack, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Amasra%2C_Turkey%2C_Castle%2C_view_from_the_island.jpg
+- **ardahan-1.webp** (Ardahan): "Atlı Kızak in Çıldır Lake.jpg", Ringofener, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Atl%C4%B1_K%C4%B1zak_in_%C3%87%C4%B1ld%C4%B1r_Lake.jpg
+- **igdir-1.webp** (Iğdır): "Iğdır ve Ağrı Dağı.jpg", Sabri76, CC0, https://commons.wikimedia.org/wiki/File:I%C4%9Fd%C4%B1r_ve_A%C4%9Fr%C4%B1_Da%C4%9F%C4%B1.jpg
+- **yalova-1.webp** (Yalova): "Termal, 77400 Termal-Yalova, Turkey - panoramio.jpg", Oğuz Han Erol, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Termal%2C_77400_Termal-Yalova%2C_Turkey_-_panoramio.jpg
+- **karabuk-1.webp** (Karabük): "Safranbolu traditional houses-2.jpg", Makalp, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Safranbolu_traditional_houses-2.jpg
+- **kilis-1.webp** (Kilis): "Kilis city center.jpg", Brian Dell, Public domain, https://commons.wikimedia.org/wiki/File:Kilis_city_center.jpg
+- **osmaniye-1.webp** (Osmaniye): "Karatepe-Aslantaş Açık Hava Müzesi-1.jpg", Panorama66, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Karatepe-Aslanta%C5%9F_A%C3%A7%C4%B1k_Hava_M%C3%BCzesi-1.jpg
+- **duzce-1.webp** (Düzce): "Güzeldere Waterfall - DÜZCE - panoramio.jpg", Ahmet KAYNARPUNAR, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:G%C3%BCzeldere_Waterfall_-_D%C3%9CZCE_-_panoramio.jpg
