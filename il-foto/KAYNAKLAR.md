@@ -198,3 +198,28 @@ Tüm fotoğraflar Wikimedia Commons'tan alınmış, 800x600 boyutuna kırpılıp
 - **mugla-iztuzu.webp** (Muğla): "Turtle Beach, Dalyan", Ebru73, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Turtle_Beach,_Dalyan.jpg
 - **mus-malazgirt.webp** (Muş): "131 Bataille de Malazgirt", Bilinmiyor (15. yy minyatürü), Public domain, https://commons.wikimedia.org/wiki/File:131_Bataille_de_Malazgirt.jpg
 - **mus-lalesi.webp** (Muş): "Tulipa aleppensis Kurdistan", Dûrzan, CC0, https://commons.wikimedia.org/wiki/File:Tulipa_aleppensis_Kurdistan.jpg
+
+
+## Bilgi fotoğrafları (Niğde–Tokat)
+
+- **nigde-gumusler-fresk.webp** (Niğde): "Gumusler Monastery North aisle Nativity 1121", Dosseman, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Gumusler_Monastery_North_aisle_Nativity_1121.jpg
+- **nigde-elma.webp** (Niğde): "Apple Niğde - Niğde Elması 2017-08-05 02-1", Zeynel Cebeci, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Apple_Ni%C4%9Fde_-_Ni%C4%9Fde_Elmas%C4%B1_2017-08-05_02-1.jpg
+- **ordu-findik.webp** (Ordu): "Nuts from Ordu", Easternbull, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Nuts_from_Ordu.jpeg
+- **rize-panorama.webp** (Rize): "Panorama of Rize", DDohler, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Panorama_of_Rize.jpg
+- **rize-ayder.webp** (Rize): "Ayder, August 2019 (1)", BSRF, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ayder,_August_2019_(1).jpg
+- **sakarya-justinianus-koprusu.webp** (Sakarya): "Sangarius Bridge, Justinyen Köprüsü-2", Acar54, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Sangarius_Bridge,_Justinyen_K%C3%B6pr%C3%BCs%C3%BC-2.JPG
+- **sakarya-islama-kofte.webp** (Sakarya): "Islama köfte in Kadıköy", E4024, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Islama_k%C3%B6fte_in_Kad%C4%B1k%C3%B6y.jpg
+- **samsun-onur-aniti.webp** (Samsun): "Samsun Onur Anıtı 2880", Dosseman, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Samsun_Onur_An%C4%B1t%C4%B1_2880.jpg
+- **samsun-kizilirmak-deltasi.webp** (Samsun): "Kızılırmak Deltası Kuş Cenneti - panoramio (10)", sami yılmaz, CC BY 3.0, https://commons.wikimedia.org/wiki/File:K%C4%B1z%C4%B1l%C4%B1rmak_Deltas%C4%B1_Ku%C5%9F_Cenneti_-_panoramio_(10).jpg
+- **siirt-buryan.webp** (Siirt): "Siirt büryan kebabı 3", İncelemeelemani, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Siirt_b%C3%BCryan_kebab%C4%B1_3.jpg
+- **siirt-fistik.webp** (Siirt): "Siirt fıstığı", Samizambak, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Siirt_f%C4%B1st%C4%B1%C4%9F%C4%B1.jpg
+- **siirt-battaniye.webp** (Siirt): "Siirt battaniye 8530", Dosseman, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Siirt_battaniye_8530.jpg
+- **sinop-inceburun.webp** (Sinop): "İnceburun Feneri", DreamP, CC0, https://commons.wikimedia.org/wiki/File:%C4%B0nceburun_Feneri.jpg
+- **sinop-diyojen.webp** (Sinop): "Diogenes statue in Sinop-bg1", Michael F. Schönitzer, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Diogenes_statue_in_Sinop-bg1.jpg
+- **sivas-kangal-kopegi.webp** (Sivas): "Anatolian Shepherd Dog - Kangal köpeği 02", Zeynel Cebeci, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Anatolian_Shepherd_Dog_-_Kangal_k%C3%B6pe%C4%9Fi_02.jpg
+- **sivas-balikli-kaplica.webp** (Sivas): "Balikli Kaplica, Kangal - panoramio", Alen Ištoković, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Balikli_Kaplica,_Kangal_-_panoramio.jpg
+- **tekirdag-kofte.webp** (Tekirdağ): "TekirdağKofte", CeeGee, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Tekirda%C4%9FKofte.JPG
+- **tekirdag-rakoczi-muzesi.webp** (Tekirdağ): "Rodostó, Rákóczi Múzeum 2024 07", Pasztilla aka Attila Terbócs, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Rodost%C3%B3,_R%C3%A1k%C3%B3czi_M%C3%BAzeum_2024_07.jpg
+- **tekirdag-namik-kemal.webp** (Tekirdağ): "Namık Kemal 1878-1.1R V01-1.2", Abdullah Frères, Public domain, https://commons.wikimedia.org/wiki/File:Nam%C4%B1k_Kemal_1878-1.1R_V01-1.2.jpg
+- **tokat-zile-kalesi.webp** (Tokat): "Zile Castle 01", Lubunya, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Zile_Castle_01.JPG
+- **tokat-kebabi.webp** (Tokat): "Tokat kebap", E4024, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Tokat_kebap.jpg
