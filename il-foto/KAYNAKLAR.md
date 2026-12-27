@@ -113,3 +113,22 @@ Tüm fotoğraflar Wikimedia Commons'tan alınmış, 800x600 boyutuna kırpılıp
 - **balikesir-kuscenneti.webp** (Balıkesir): "Manyas Kuş Cenneti", Ibrahimarslanca, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Manyas_Ku%C5%9F_Cenneti.jpg
 - **adana-altin-koza.webp** (Adana): "AKSM during Altın Koza Festival", Seyhan668, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:AKSM_during_Alt%C4%B1n_Koza_Festival.png
 - **artvin-kafkasor-boga.webp** (Artvin): "Er Meydanı - panoramio", hursitakinci, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Er_Meydan%C4%B1_-_panoramio.jpg
+
+## Bilgi fotoğrafları (Bilecik–Denizli)
+
+- **bilecik-sogut.webp** (Bilecik): "Screenshot 20200623 202323 com.android.gallery3d", Chnaygun, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Screenshot_20200623_202323_com.android.gallery3d.jpg
+- **bingol-gol.webp** (Bingöl): "Yüzen adalar ve bulut", Fatih YILMAZ, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Y%C3%BCzen_adalar_ve_bulut.jpg
+- **bingol-yuzen-adalar.webp** (Bingöl): "Yüzen adalara tepeden bakış", Rotadefterim, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Y%C3%BCzen_adalara_tepeden_bak%C4%B1%C5%9F.jpg
+- **bitlis-ahlat-mezarligi.webp** (Bitlis): "Turkey Seljuk Cemetery Ahlat (04)", Zorka Sojka, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Turkey_Seljuk_Cemetery_Ahlat_(04).jpg
+- **bolu-mengen-asci.webp** (Bolu): "Osman GÜLDEMİR Mengen, Bolu'da Osmanlı Yemekleri Sergisi, Ekim 2016", Beter800, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Osman_G%C3%9CLDEM%C4%B0R_Mengen,_Bolu'da_Osmanl%C4%B1_Yemekleri_Sergisi,_Ekim_2016.jpg
+- **bolu-yedigoller.webp** (Bolu): "TR Yedigöller asv2021-10 img02", A.Savin, FAL, https://commons.wikimedia.org/wiki/File:TR_Yedig%C3%B6ller_asv2021-10_img02.jpg
+- **burdur-hadrianus.webp** (Burdur): "Head of the statue of emperor Hadrian", Bodrumlu55, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Head_of_the_statue_of_emperor_Hadrian.jpg
+- **bursa-ulu-cami.webp** (Bursa): "Bursa - Bursa Grand Mosque - 20230709201719", Canercangul, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Bursa_-_Bursa_Grand_Mosque_-_20230709201719.jpg
+- **bursa-iskender.webp** (Bursa): "Iskender Kebap Bursa Iskender", Benreis, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Iskender_Kebap_Bursa_Iskender.JPG
+- **canakkale-troya.webp** (Çanakkale): "Legendary walls of Troy (8708672267)", Jorge Láscar, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Legendary_walls_of_Troy_(8708672267).jpg
+- **canakkale-sehitler-aniti.webp** (Çanakkale): "Çanakkale Martyrs' Memorial viewed from the Dardanelles Strait", Julian Lupyan, CC0, https://commons.wikimedia.org/wiki/File:%C3%87anakkale_Martyrs'_Memorial_viewed_from_the_Dardanelles_Strait.jpg
+- **cankiri-tuz-magarasi.webp** (Çankırı): "Çankırı Salt Cave", Tevfik Teker, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%C3%87ank%C4%B1r%C4%B1_Salt_Cave.jpg
+- **cankiri-ilgaz.webp** (Çankırı): "Ilgaz Mountain National Park, Çankırı-Kastamonu, Turkey - Murat Özsoy 18", Murat Özsoy 1958, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ilgaz_Mountain_National_Park,_%C3%87ank%C4%B1r%C4%B1-Kastamonu,_Turkey_-_Murat_%C3%96zsoy_18.jpg
+- **corum-leblebi.webp** (Çorum): "Leblebi", Physicistjedi, Public domain, https://commons.wikimedia.org/wiki/File:Leblebi.jpg
+- **denizli-hierapolis.webp** (Denizli): "Theatre of Hierapolis 1", Iurieph, CC0, https://commons.wikimedia.org/wiki/File:Theatre_of_Hierapolis_1.jpg
+- **denizli-horoz.webp** (Denizli): "TR Denizli asv2020-02 img13 The Rooster", A.Savin, FAL, https://commons.wikimedia.org/wiki/File:TR_Denizli_asv2020-02_img13_The_Rooster.jpg
