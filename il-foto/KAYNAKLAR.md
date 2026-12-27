@@ -223,3 +223,24 @@ Tüm fotoğraflar Wikimedia Commons'tan alınmış, 800x600 boyutuna kırpılıp
 - **tekirdag-namik-kemal.webp** (Tekirdağ): "Namık Kemal 1878-1.1R V01-1.2", Abdullah Frères, Public domain, https://commons.wikimedia.org/wiki/File:Nam%C4%B1k_Kemal_1878-1.1R_V01-1.2.jpg
 - **tokat-zile-kalesi.webp** (Tokat): "Zile Castle 01", Lubunya, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Zile_Castle_01.JPG
 - **tokat-kebabi.webp** (Tokat): "Tokat kebap", E4024, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Tokat_kebap.jpg
+
+
+## Bilgi fotoğrafları (Trabzon–Karaman)
+
+- **trabzon-uzungol.webp** (Trabzon): "Uzungöl lake and town", İhsan Deniz Kılıçoğlu, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Uzung%C3%B6l_lake_and_town.jpg
+- **trabzon-akcaabat-kofte.webp** (Trabzon): "Akcaabatkofte", Cemertem, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Akcaabatkofte.jpg
+- **tunceli-munzur-gozeleri.webp** (Tunceli): "Munzur Vadisi Milli Parkı Munzur Gözeleri", Zgcnkygsz, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Munzur_Vadisi_Milli_Park%C4%B1_Munzur_G%C3%B6zeleri.jpg
+- **sanliurfa-gobeklitepe.webp** (Şanlıurfa): "Excavated stone enclosure with T-shaped pillars, Göbekli Tepe, Şanlıurfa Province, Turkey, 2024", Middle East Minorities, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Excavated_stone_enclosure_with_T-shaped_pillars,_G%C3%B6bekli_Tepe,_%C5%9Eanl%C4%B1urfa_Province,_Turkey,_2024.jpg
+- **sanliurfa-harran-evleri.webp** (Şanlıurfa): "Harran Beehive houses 195", Dosseman, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Harran_Beehive_houses_195.jpg
+- **usak-halisi.webp** (Uşak): "Star Ushak Carpet MET DP270100", Metropolitan Museum of Art, CC0, https://commons.wikimedia.org/wiki/File:Star_Ushak_Carpet_MET_DP270100.jpg
+- **usak-karun-hazinesi.webp** (Uşak): "The winged seahorse", Kissmegoodbye22, CC0, https://commons.wikimedia.org/wiki/File:The_winged_seahorse.jpg
+- **van-golu.webp** (Van): "Van Lake View From Akdamar Island", Airtag, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Van_Lake_View_From_Akdamar_Island.jpg
+- **van-kedisi.webp** (Van): "VAN CAT", Estin Giç Giç, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:VAN_CAT.png
+- **yozgat-kerkenes.webp** (Yozgat): "Kerkenes 04", Ingeborg Simon, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Kerkenes_04.jpg
+- **zonguldak-gokgol.webp** (Zonguldak): "Zonguldak Gökgöl Mağarası (9)", İncelemeelemani, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Zonguldak_G%C3%B6kg%C3%B6l_Ma%C4%9Faras%C4%B1_(9).jpg
+- **aksaray-sultanhani.webp** (Aksaray): "Sultanhanı Kervansaray. Sultanhanı", José Luis Filpo Cabana, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Sultanhan%C4%B1_Kervansaray._Sultanhan%C4%B1.jpg
+- **aksaray-hasandagi.webp** (Aksaray): "Hasan Dağı volcano", Asaview, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Hasan_Da%C4%9F%C4%B1_volcano.jpg
+- **bayburt-baksi-muzesi.webp** (Bayburt): "Baksimuseum", M4x3m1l14n, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Baksimuseum.jpg
+- **bayburt-dede-korkut.webp** (Bayburt): "Kitab-ı Dede Korkut ala-lisan-i Ta'ife-i Oğuzhan, Dresden", Bilinmiyor (Dresden el yazması), Public domain, https://commons.wikimedia.org/wiki/File:Kitab-%C4%B1_Dede_Korkut_ala-lisan-i_Ta'ife-i_O%C4%9Fuzhan,_Dresden.jpg
+- **karaman-mehmet-bey.webp** (Karaman): "Mehmet Bey", Nedim Ardoğa, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mehmet_Bey.jpg
+- **karaman-binbirkilise.webp** (Karaman): "Binbirkilise1", Kpisimon, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Binbirkilise1.jpg
