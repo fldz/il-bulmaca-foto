@@ -155,3 +155,24 @@ Tüm fotoğraflar Wikimedia Commons'tan alınmış, 800x600 boyutuna kırpılıp
 - **gumushane-evler.webp** (Gümüşhane): "Gümüşhane Ottoman houses (Photo by Scott Dexter, June 20, 2012) (7884335224)", Scott Dexter, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:G%C3%BCm%C3%BC%C5%9Fhane_Ottoman_houses_(Photo_by_Scott_Dexter,_June_20,_2012)_(7884335224).jpg
 - **gumushane-pestil-kome.webp** (Gümüşhane): "Cevizli sucuk, pestil and köme", Ghanevalilik, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Cevizli_sucuk,_pestil_and_k%C3%B6me.jpg
 - **hakkari-uludoruk-buzulu.webp** (Hakkari): "Uludoruk (Reşko) Glacier", Arif Aslan (VOA), Public domain, https://commons.wikimedia.org/wiki/File:Uludoruk_(Re%C5%9Fko)_Glacier.jpg
+
+## Bilgi fotoğrafları (Hatay–Kırşehir)
+
+- **hatay-kunefe.webp** (Hatay): "Künefe - pistachio", E4024, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:K%C3%BCnefe_-_pistachio.jpg
+- **hatay-meclis-binasi.webp** (Hatay): "Antakya Building of the National Assembly of Hatay State in 2004 7808", Dosseman, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Antakya_Building_of_the_National_Assembly_of_Hatay_State_in_2004_7808.jpg
+- **isparta-gul.webp** (Isparta): "Rosa damascena5", Kurt Stüber, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Rosa_damascena5.jpg
+- **mersin-pavlus-kuyusu.webp** (Mersin): "Tarsus at St. Paul's well in 2007 0537", Dosseman, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Tarsus_at_St._Paul's_well_in_2007_0537.jpg
+- **mersin-cennet-obrugu.webp** (Mersin): "023 Cennetobrugu.07.2006 resize", Gothika, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:023_Cennetobrugu.07.2006_resize.JPG
+- **istanbul-bogaz-koprusu.webp** (İstanbul): "Bosphorus Bridge across Bosphorus Strait, connecting Europe and Asia (Ank Kumar) 08", Ank Kumar, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Bosphorus_Bridge_across_Bosphorus_Strait,_connecting_Europe_and_Asia_(Ank_Kumar)_08.jpg
+- **izmir-saat-kulesi.webp** (İzmir): "İzmir Clock Tower, December 2020", BSRF, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%C4%B0zmir_Clock_Tower,_December_2020.jpg
+- **izmir-boyoz.webp** (İzmir): "Boyoz in İzmir", BSRF, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Boyoz_in_%C4%B0zmir.jpg
+- **kars-peynir.webp** (Kars): "Buyuk Zavotlar - Famous Local Cheese in Shop Window - Kars - Turkey (5815590821)", Adam Jones, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Buyuk_Zavotlar_-_Famous_Local_Cheese_in_Shop_Window_-_Kars_-_Turkey_(5815590821).jpg
+- **kars-sarikamis.webp** (Kars): "Seyma ihtiyar sarikamis", Seyma Ihtiyar, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Seyma_ihtiyar_sarikamis.jpg
+- **kastamonu-ataturk-1925.webp** (Kastamonu): "Atatürk Kastamonu 1925", Bilinmiyor, Public domain, https://commons.wikimedia.org/wiki/File:Atat%C3%BCrk_Kastamonu_1925.jpg
+- **kastamonu-mahmut-bey-camii.webp** (Kastamonu): "Mahmut Bey Mosque 1359", Dosseman, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mahmut_Bey_Mosque_1359.jpg
+- **kastamonu-celtik.webp** (Kastamonu): "Çeltik", Rotadefterim, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%C3%87eltik.jpg
+- **kayseri-kultepe-tableti.webp** (Kayseri): "Old assyrian tablet - will of Agua - Kultepe Anatolian Civilizations Museum", Ray Swi-hymn, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Old_assyrian_tablet_-_will_of_Agua_-_Kultepe_Anatolian_Civilizations_Museum.jpg
+- **kayseri-mimar-sinan-evi.webp** (Kayseri): "Ağırnas Mimar Sinan Evi", Hamdigumus, CC0, https://commons.wikimedia.org/wiki/File:A%C4%9F%C4%B1rnas_Mimar_Sinan_Evi.jpg
+- **kirklareli-dupnisa.webp** (Kırklareli): "Dupnisa Cave", Mrsevinc, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Dupnisa_Cave.jpg
+- **kirsehir-ahi-evran.webp** (Kırşehir): "Kirahievran (cropped)1", Omur Tanyel, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Kirahievran_(cropped)1.jpg
+- **kirsehir-neset-ertas-sazi.webp** (Kırşehir): "Neşet Ertaş'ın sazı", Jelican9, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ne%C5%9Fet_Erta%C5%9F'%C4%B1n_saz%C4%B1.jpg
