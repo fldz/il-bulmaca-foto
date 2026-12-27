@@ -132,3 +132,26 @@ Tüm fotoğraflar Wikimedia Commons'tan alınmış, 800x600 boyutuna kırpılıp
 - **corum-leblebi.webp** (Çorum): "Leblebi", Physicistjedi, Public domain, https://commons.wikimedia.org/wiki/File:Leblebi.jpg
 - **denizli-hierapolis.webp** (Denizli): "Theatre of Hierapolis 1", Iurieph, CC0, https://commons.wikimedia.org/wiki/File:Theatre_of_Hierapolis_1.jpg
 - **denizli-horoz.webp** (Denizli): "TR Denizli asv2020-02 img13 The Rooster", A.Savin, FAL, https://commons.wikimedia.org/wiki/File:TR_Denizli_asv2020-02_img13_The_Rooster.jpg
+
+## Bilgi fotoğrafları (Diyarbakır–Hakkari)
+
+- **diyarbakir-hevsel.webp** (Diyarbakır): "Hevsel Gardens, Diyarbakır (2)", Radosław Botev, CC BY 3.0 pl, https://commons.wikimedia.org/wiki/File:Hevsel_Gardens,_Diyarbak%C4%B1r_(2).jpg
+- **diyarbakir-karpuz.webp** (Diyarbakır): "Watermelone", Uğur Akgöz, CC BY-SA 2.5, https://commons.wikimedia.org/wiki/File:Watermelone.JPG
+- **edirne-selimiye.webp** (Edirne): "Edirne Selimiye Mosque Exterior South side 037", Dosseman, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Edirne_Selimiye_Mosque_Exterior_South_side_037.jpg
+- **edirne-selimiye-kubbe.webp** (Edirne): "Interior of dome, Selimiye Mosque, Edirne - Tarik Kaan Muslu", Tarikkaanmuslu, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Interior_of_dome,_Selimiye_Mosque,_Edirne_-_Tarik_Kaan_Muslu.jpg
+- **edirne-kirkpinar.webp** (Edirne): "Basolyagci1", Alperx, Public domain, https://commons.wikimedia.org/wiki/File:Basolyagci1.jpg
+- **elazig-hazar-golu.webp** (Elazığ): "Hazar Gölü mavi sandal", Şenol zümrüt, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Hazar_G%C3%B6l%C3%BC_mavi_sandal.jpg
+- **elazig-keban.webp** (Elazığ): "Keban Barajı", Ensarseker1, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Keban_Baraj%C4%B1.jpg
+- **erzincan-tulum.webp** (Erzincan): "Otlu tulum peyniri", E4024, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Otlu_tulum_peyniri.jpg
+- **erzurum-kongre-binasi.webp** (Erzurum): "Windows, Erzurum Congress Building 01", Zeynel Cebeci, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Windows,_Erzurum_Congress_Building_01.jpg
+- **erzurum-cag-kebabi.webp** (Erzurum): "20250104 Cağ kebabı", Basak, CC0, https://commons.wikimedia.org/wiki/File:20250104_Ca%C4%9F_kebab%C4%B1.jpg
+- **eskisehir-luletasi.webp** (Eskişehir): "Meerschaum Pipe with Amber Mouth Late 19th Century", Tangerineduel, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Meerschaum_Pipe_with_Amber_Mouth_Late_19th_Century.jpg
+- **eskisehir-nasreddin-hoca.webp** (Eskişehir): "Statue of Nasreddin Hoca in Antalya", Kvazimodo, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Statue_of_Nasreddin_Hoca_in_Antalya.jpg
+- **gaziantep-cingene-kizi.webp** (Gaziantep): "Gaziantep Zeugma Museum Gypsy mosaic 0396", Dosseman, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Gaziantep_Zeugma_Museum_Gypsy_mosaic_0396.jpg
+- **gaziantep-ali-nazik.webp** (Gaziantep): "Ali Nazik", E4024, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ali_Nazik.jpg
+- **gaziantep-fistik.webp** (Gaziantep): "Dalında Antep Fıstığı", Bilinmiyor, CC0, https://commons.wikimedia.org/wiki/File:Dal%C4%B1nda_Antep_F%C4%B1st%C4%B1%C4%9F%C4%B1.jpg
+- **giresun-findik.webp** (Giresun): "Hazelnut orchard, Giresun 01", Zeynel Cebeci, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Hazelnut_orchard,_Giresun_01.jpg
+- **giresun-aksu.webp** (Giresun): "Aksu Çayı, Giresun 04", Zeynel Cebeci, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Aksu_%C3%87ay%C4%B1,_Giresun_04.jpg
+- **gumushane-evler.webp** (Gümüşhane): "Gümüşhane Ottoman houses (Photo by Scott Dexter, June 20, 2012) (7884335224)", Scott Dexter, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:G%C3%BCm%C3%BC%C5%9Fhane_Ottoman_houses_(Photo_by_Scott_Dexter,_June_20,_2012)_(7884335224).jpg
+- **gumushane-pestil-kome.webp** (Gümüşhane): "Cevizli sucuk, pestil and köme", Ghanevalilik, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Cevizli_sucuk,_pestil_and_k%C3%B6me.jpg
+- **hakkari-uludoruk-buzulu.webp** (Hakkari): "Uludoruk (Reşko) Glacier", Arif Aslan (VOA), Public domain, https://commons.wikimedia.org/wiki/File:Uludoruk_(Re%C5%9Fko)_Glacier.jpg
