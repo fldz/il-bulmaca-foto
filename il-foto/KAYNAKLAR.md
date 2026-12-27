@@ -244,3 +244,19 @@ Tüm fotoğraflar Wikimedia Commons'tan alınmış, 800x600 boyutuna kırpılıp
 - **bayburt-dede-korkut.webp** (Bayburt): "Kitab-ı Dede Korkut ala-lisan-i Ta'ife-i Oğuzhan, Dresden", Bilinmiyor (Dresden el yazması), Public domain, https://commons.wikimedia.org/wiki/File:Kitab-%C4%B1_Dede_Korkut_ala-lisan-i_Ta'ife-i_O%C4%9Fuzhan,_Dresden.jpg
 - **karaman-mehmet-bey.webp** (Karaman): "Mehmet Bey", Nedim Ardoğa, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mehmet_Bey.jpg
 - **karaman-binbirkilise.webp** (Karaman): "Binbirkilise1", Kpisimon, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Binbirkilise1.jpg
+
+
+## Bilgi fotoğrafları (Kırıkkale–Düzce)
+
+- **kirikkale-kizilirmak.webp** (Kırıkkale): "Kırıkkale 08 10 2007 Kızılırmaktal", Volker Höhfeld, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:K%C4%B1r%C4%B1kkale_08_10_2007_K%C4%B1z%C4%B1l%C4%B1rmaktal.jpg
+- **batman-petrol-iscileri-aniti.webp** (Batman): "Oil Well Workers Monument, Batman City (Türkiye)", Zalasem1, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Oil_Well_Workers_Monument,_Batman_City_(T%C3%BCrkiye).jpg
+- **batman-hasankeyf.webp** (Batman): "Hasankeyf 01", Zeynep Tağu, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Hasankeyf_01.jpg
+- **sirnak-cudi-dagi.webp** (Şırnak): "Cudi-dagh-tr-1829", Timo Roller, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Cudi-dagh-tr-1829.jpg
+- **sirnak-cezeri-fil-saati.webp** (Şırnak): ""The Elephant Clock", Folio from a Book of the Knowledge of Ingenious Mechanical Devices by al-Jazari MET DP234075", el-Cezerî (Metropolitan Museum of Art), CC0, https://commons.wikimedia.org/wiki/File:%22The_Elephant_Clock%22,_Folio_from_a_Book_of_the_Knowledge_of_Ingenious_Mechanical_Devices_by_al-Jazari_MET_DP234075.jpg
+- **igdir-kayisi.webp** (Iğdır): "Yaycı köyü kayısı bağı - panoramio", carsigdir, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Yayc%C4%B1_k%C3%B6y%C3%BC_kay%C4%B1s%C4%B1_ba%C4%9F%C4%B1_-_panoramio.jpg
+- **yalova-sahil.webp** (Yalova): "Yalova Seaside", Annikat53, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Yalova_Seaside.JPG
+- **yalova-ataturk-kosku.webp** (Yalova): "Yalova Atatürk Köşkü Cephe görünüm", Kesim00, CC0, https://commons.wikimedia.org/wiki/File:Yalova_Atat%C3%BCrk_K%C3%B6%C5%9Fk%C3%BC_Cephe_g%C3%B6r%C3%BCn%C3%BCm.jpg
+- **karabuk-safran.webp** (Karabük): "Crocus sativus - Saffron crocus - Safran 01", Zeynel Cebeci, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Crocus_sativus_-_Saffron_crocus_-_Safran_01.JPG
+- **karabuk-kardemir.webp** (Karabük): "Kardemir 1250030aa", Nevit Dilmen, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Kardemir_1250030aa.jpg
+- **osmaniye-yer-fistigi.webp** (Osmaniye): "Bahçe, Osmaniye Yer fıstığı", Koladorina, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Bah%C3%A7e,_Osmaniye_Yer_f%C4%B1st%C4%B1%C4%9F%C4%B1.jpg
+- **duzce-prusias-ad-hypium.webp** (Düzce): "Prusias ad Hypium 08", Ingeborg Simon, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Prusias_ad_Hypium_08.jpg
