@@ -83,3 +83,33 @@ Tüm fotoğraflar Wikimedia Commons'tan alınmış, 800x600 boyutuna kırpılıp
 - **kilis-1.webp** (Kilis): "Kilis city center.jpg", Brian Dell, Public domain, https://commons.wikimedia.org/wiki/File:Kilis_city_center.jpg
 - **osmaniye-1.webp** (Osmaniye): "Karatepe-Aslantaş Açık Hava Müzesi-1.jpg", Panorama66, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Karatepe-Aslanta%C5%9F_A%C3%A7%C4%B1k_Hava_M%C3%BCzesi-1.jpg
 - **duzce-1.webp** (Düzce): "Güzeldere Waterfall - DÜZCE - panoramio.jpg", Ahmet KAYNARPUNAR, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:G%C3%BCzeldere_Waterfall_-_D%C3%9CZCE_-_panoramio.jpg
+
+## Bilgi fotoğrafları (Adana–Balıkesir)
+
+- **adana-kebap.webp** (Adana): "Adana kebabı in Ankara", E4024, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Adana_kebab%C4%B1_in_Ankara.jpg
+- **adiyaman-nemrut-heykeller.webp** (Adıyaman): "Mount Nemrut", Florian Koch, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Mount_Nemrut.jpg
+- **adiyaman-nemrut-dogu-teras.webp** (Adıyaman): "Mount Nemrut - East Terrace (4961323529)", Klearchos Kapoutsis, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Mount_Nemrut_-_East_Terrace_%284961323529%29.jpg
+- **adiyaman-cendere.webp** (Adıyaman): "Severan Bridge, Turkey 01", Bernard Gagnon, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Severan_Bridge%2C_Turkey_01.jpg
+- **afyonkarahisar-kale.webp** (Afyonkarahisar): "Burgberg Afyonkarahisar 02", Ingeborg Simon, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Burgberg_Afyonkarahisar_02.jpg
+- **afyonkarahisar-kaymak.webp** (Afyonkarahisar): "Ekmek kadayıfı with water buffalo kaymak from Afyonkarahisar", E4024, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ekmek_kaday%C4%B1f%C4%B1_with_water_buffalo_kaymak_from_Afyonkarahisar.jpg
+- **afyonkarahisar-buyuk-taarruz.webp** (Afyonkarahisar): "Afyon Büyük Taarruz Şehitliği Ve Mustafa Kemal Atatürk Anıtı - Afyonkarahisar", Beshogur, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Afyon_B%C3%BCy%C3%BCk_Taarruz_%C5%9Eehitli%C4%9Fi_Ve_Mustafa_Kemal_Atat%C3%BCrk_An%C4%B1t%C4%B1_-_Afyonkarahisar.jpg
+- **agri-dagi.webp** (Ağrı): "Doğubayazıt ve Ağrı Dağı", ender gürel, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Do%C4%9Fubayaz%C4%B1t_ve_A%C4%9Fr%C4%B1_Da%C4%9F%C4%B1.jpg
+- **agri-ishak-pasa.webp** (Ağrı): "ISHAKPASA SARAYI", Omer404, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:ISHAKPASA_SARAYI.jpg
+- **amasya-kral-mezarlari.webp** (Amasya): "Amasya Tombs A-C and palace terrace from W (1993)", Mark Landon, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Amasya_Tombs_A-C_and_palace_terrace_from_W_%281993%29.jpg
+- **amasya-celebi-mehmed.webp** (Amasya): "Mehmed I miniature", Bilinmiyor, Public domain, https://commons.wikimedia.org/wiki/File:Mehmed_I_miniature.jpg
+- **amasya-strabon.webp** (Amasya): "Statue of Strabo in Amasia", Erturac, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Statue_of_Strabo_in_Amasia.jpg
+- **ankara-sehir.webp** (Ankara): "View of Ankara city from the castle", Tsdlnsaıd, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:View_of_Ankara_city_from_the_castle.jpg
+- **ankara-keci.webp** (Ankara): "Angora goat flickr", Tim Green, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Angora_goat_flickr.jpg
+- **antalya-aspendos.webp** (Antalya): "Aspendos Amphitheatre", Saffron Blaze, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Aspendos_Amphitheatre.jpg
+- **antalya-yivli-minare.webp** (Antalya): "Yivli Minaret Mosque Antalya", Saffron Blaze, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Yivli_Minaret_Mosque_Antalya.jpg
+- **antalya-likya-yolu.webp** (Antalya): "2023-11-04 Lycian Way near Kaş", Alexkom000, CC BY 4.0, https://commons.wikimedia.org/wiki/File:2023-11-04_Lycian_Way_near_Ka%C5%9F.jpg
+- **artvin-deriner.webp** (Artvin): "Back Side of Deriner Dam, Province of Artvin, Turkey", ERG Insaat, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Back_Side_of_Deriner_Dam%2C_Province_of_Artvin%2C_Turkey.jpg
+- **artvin-macahel.webp** (Artvin): "The Camili (Macahel) 1", Leplebi, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:The_Camili_%28Macahel%29_1.jpg
+- **aydin-thales.webp** (Aydın): "Arte romana, testa di talete di mileto, II sec.", Sailko, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Arte_romana%2C_testa_di_talete_di_mileto%2C_II_sec..JPG
+- **aydin-afrodit-tapinagi.webp** (Aydın): "The Temple of Aphrodite, built in the Ionic order in stages during the Roman per", Carole Raddato, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:The_Temple_of_Aphrodite%2C_built_in_the_Ionic_order_in_stages_during_the_Roman_period_%28from_1st_century_BC_to_2nd_century_AD%29_and_later_converted_into_a_Christian_basilica%2C_Aphrodisias%2C_Caria%2C_Turkey_%2820300922019%29.jpg
+- **aydin-didyma.webp** (Aydın): "Temple of Apollo, Didyma 01", Bernard Gagnon, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Temple_of_Apollo%2C_Didyma_01.jpg
+- **balikesir-kaz-daglari.webp** (Balıkesir): "KazDaglariView", Boracco, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:KazDaglariView.jpg
+- **balikesir-cunda.webp** (Balıkesir): "View from Cunda Island", Magurale, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:View_from_Cunda_Island.jpg
+- **balikesir-kuscenneti.webp** (Balıkesir): "Manyas Kuş Cenneti", Ibrahimarslanca, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Manyas_Ku%C5%9F_Cenneti.jpg
+- **adana-altin-koza.webp** (Adana): "AKSM during Altın Koza Festival", Seyhan668, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:AKSM_during_Alt%C4%B1n_Koza_Festival.png
+- **artvin-kafkasor-boga.webp** (Artvin): "Er Meydanı - panoramio", hursitakinci, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Er_Meydan%C4%B1_-_panoramio.jpg
