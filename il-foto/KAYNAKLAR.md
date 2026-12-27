@@ -176,3 +176,25 @@ Tüm fotoğraflar Wikimedia Commons'tan alınmış, 800x600 boyutuna kırpılıp
 - **kirklareli-dupnisa.webp** (Kırklareli): "Dupnisa Cave", Mrsevinc, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Dupnisa_Cave.jpg
 - **kirsehir-ahi-evran.webp** (Kırşehir): "Kirahievran (cropped)1", Omur Tanyel, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Kirahievran_(cropped)1.jpg
 - **kirsehir-neset-ertas-sazi.webp** (Kırşehir): "Neşet Ertaş'ın sazı", Jelican9, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ne%C5%9Fet_Erta%C5%9F'%C4%B1n_saz%C4%B1.jpg
+
+## Bilgi fotoğrafları (Kocaeli–Nevşehir)
+
+- **kocaeli-hereke.webp** (Kocaeli): "Hereke Teppich 410DSC 0021 (48031141781)", János Korom, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Hereke_Teppich_410DSC_0021_(48031141781).jpg
+- **kocaeli-pismaniye.webp** (Kocaeli): "Pişmaniye in its classical box", E4024, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Pi%C5%9Fmaniye_in_its_classical_box.jpg
+- **kocaeli-izmit-korfezi.webp** (Kocaeli): "İzmit Körfezi genel", Ucandairebaskani, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%C4%B0zmit_K%C3%B6rfezi_genel.jpg
+- **konya-ovasi.webp** (Konya): "Konya Ovası 25 09 1972 südlich Altınekin", Volker Höhfeld, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Konya_Ovas%C4%B1_25_09_1972_s%C3%BCdlich_Alt%C4%B1nekin.jpg
+- **konya-catalhoyuk.webp** (Konya): "Çatalhöyük, 7400 BC, Konya, Turkey - UNESCO World Heritage Site, 06", Murat Özsoy 1958, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%C3%87atalh%C3%B6y%C3%BCk,_7400_BC,_Konya,_Turkey_-_UNESCO_World_Heritage_Site,_06.jpg
+- **kutahya-cini.webp** (Kütahya): "Kütahya Ceramics Museum various gift by Altın Çini 3752", Dosseman, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:K%C3%BCtahya_Ceramics_Museum_various_gift_by_Alt%C4%B1n_%C3%87ini_3752.jpg
+- **malatya-arslantepe.webp** (Malatya): "Arslantepe Ruins, Malatya 03", Zeynel Cebeci, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Arslantepe_Ruins,_Malatya_03.jpg
+- **manisa-mesir-festivali.webp** (Manisa): "Mesir Macunu Festivali 2010 Manisa Turkey", RKTanitim, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Mesir_Macunu_Festivali_2010_Manisa_Turkey.JPG
+- **manisa-lidya-sikkesi.webp** (Manisa): "Gold stater MET DP109257", The Metropolitan Museum of Art, CC0, https://commons.wikimedia.org/wiki/File:Gold_stater_MET_DP109257.jpg
+- **manisa-aglayan-kaya.webp** (Manisa): "Ağlayan Kaya, Spil Dağı", Carole Raddato, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:A%C4%9Flayan_Kaya,_Spil_Da%C4%9F%C4%B1.jpg
+- **kahramanmaras-dondurma.webp** (Kahramanmaraş): "Maraş dondurma", E4024, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mara%C5%9F_dondurma.jpg
+- **kahramanmaras-kale.webp** (Kahramanmaraş): "Kahramanmaraş Citadel 084", Dosseman, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Kahramanmara%C5%9F_Citadel_084.jpg
+- **mardin-deyrulzafaran.webp** (Mardin): "Mor Hananyo Monastery 12", Izabela Miszczak, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mor_Hananyo_Monastery_12.jpg
+- **mardin-midyat-telkari.webp** (Mardin): "Midyat Silver Jewelry 1310249 Nevit", Nevit Dilmen, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Midyat_Silver_Jewelry_1310249_Nevit.jpg
+- **mugla-halikarnas-mozolesi.webp** (Muğla): "The ruins of the Mausoleum of Halicarnassus, constructed for King Mausolus during the mid-4th century BC at Halicarnassus in Caria, Bodrum, Turkey (17459606776)", Carole Raddato, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:The_ruins_of_the_Mausoleum_of_Halicarnassus,_constructed_for_King_Mausolus_during_the_mid-4th_century_BC_at_Halicarnassus_in_Caria,_Bodrum,_Turkey_(17459606776).jpg
+- **mugla-cam-bali.webp** (Muğla): "Pine branch with Marchalina hellenica honeydew", Diomidis Spinellis, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Pine_branch_with_Marchalina_hellenica_honeydew.jpg
+- **mugla-iztuzu.webp** (Muğla): "Turtle Beach, Dalyan", Ebru73, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Turtle_Beach,_Dalyan.jpg
+- **mus-malazgirt.webp** (Muş): "131 Bataille de Malazgirt", Bilinmiyor (15. yy minyatürü), Public domain, https://commons.wikimedia.org/wiki/File:131_Bataille_de_Malazgirt.jpg
+- **mus-lalesi.webp** (Muş): "Tulipa aleppensis Kurdistan", Dûrzan, CC0, https://commons.wikimedia.org/wiki/File:Tulipa_aleppensis_Kurdistan.jpg
